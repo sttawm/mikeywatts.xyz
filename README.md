@@ -10,6 +10,9 @@ index.html          Home: photo, links, and the full bio (About Me lives here)
 about.html          Redirect to / (kept so old links still work)
 research.html       ML Projects & Research
 presentations.html  Paper Presentations
+projects.html       Non-ML Work
+writing.html        Writing index
+writing/            Individual writing pages
 style.css           All styling (light + dark)
 assets/             photo.jpg, favicon.svg
 CNAME               Custom domain for GitHub Pages

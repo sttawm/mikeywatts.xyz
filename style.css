@@ -103,6 +103,16 @@ code {
 /* Post */
 .post .meta { display: block; margin: 0 0 1.5rem .0; }
 .post p { margin: 1rem 0; }
+.post .preface { color: var(--muted); font-style: italic; }
+.post hr { border: 0; border-top: 1px solid var(--border); margin: 1.75rem 0; }
+.post blockquote {
+  margin: 1.25rem 0;
+  padding: 0 0 0 1rem;
+  border-left: 3px solid var(--border);
+  color: var(--muted);
+}
+.post .fn-ref { text-decoration: none; }
+.post .footnote { color: var(--muted); font-size: .9rem; margin-top: 2rem; }
 
 /* Footer */
 .site-footer {
