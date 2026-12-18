@@ -13,6 +13,7 @@ presentations.html  Paper Presentations
 projects.html       Non-ML Work
 writing.html        Writing index
 writing/            Individual writing pages
+resume/             One-page resume (self-contained page; prints to one letter page)
 style.css           All styling (light + dark)
 assets/             photo.jpg, favicon.svg
 CNAME               Custom domain for GitHub Pages
