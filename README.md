@@ -13,15 +13,15 @@ presentations.html  Paper Presentations
 projects.html       Non-ML Work
 writing.html        Writing index
 writing/            Individual writing pages
-resume/             One-page resume (self-contained page; prints to one letter page)
+cv/                 One-page CV (self-contained page; prints to one letter page)
+resume/             Redirect to /cv/ (kept so old links still work)
 style.css           All styling (light + dark)
 assets/             photo.jpg, favicon.svg
 CNAME               Custom domain for GitHub Pages
 404.html            Not-found page
 ```
 
-The CV is an external Google Doc, linked from the homepage links row and
-reachable at `/cv` (a redirect page in `cv/index.html`).
+The CV is the page at `/cv/`, linked from the homepage links row.
 
 ## Editing
 
